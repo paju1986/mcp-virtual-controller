@@ -125,3 +125,6 @@ Button aliases are accepted (`cross`/`circle`/`square`/`triangle`, `l1`/`r1`,
   "Steam Input" for the game (it maps the pad automatically).
 - **Verify what the kernel sees** — `cat /proc/bus/input/devices` should
   show `MCP Virtual Gamepad` with `Bus=0003 Vendor=045e Product=028e`.
+## License
+
+GPL-3.0-or-later — see [LICENSE](LICENSE).
